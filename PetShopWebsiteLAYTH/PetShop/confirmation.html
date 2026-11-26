@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation | Paws &amp; Whiskers Pet Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Paws <span>&amp;</span> Whiskers</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Pets &amp; Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="order.html" class="active">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-banner">
+    <h1>Thank You!</h1>
+    <button class="btn" id="themeBtn">Dark Mode</button>
+  </div>
+
+  <main>
+    <section>
+      <h2>Your Order Summary</h2>
+      <p style="text-align:center;">We received your order. Here are the details you entered:</p>
+
+      <!-- This table is filled by JavaScript -->
+      <table>
+        <tr><th>Name</th><td id="showName"></td></tr>
+        <tr><th>Email</th><td id="showEmail"></td></tr>
+        <tr><th>Phone</th><td id="showPhone"></td></tr>
+        <tr><th>Pet</th><td id="showPet"></td></tr>
+        <tr><th>Extras</th><td id="showExtras"></td></tr>
+        <tr><th>Pickup Date</th><td id="showDate"></td></tr>
+        <tr><th>Notes</th><td id="showNotes"></td></tr>
+        <tr><th>Total Price</th><td id="showTotal"></td></tr>
+      </table>
+
+      <p style="text-align:center;">
+        <a href="index.html" class="btn">Back to Home</a>
+        <a href="order.html" class="btn btn-outline">New Order</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Paws &amp; Whiskers Pet Shop - Riyadh, Saudi Arabia</p>
+    <p id="dateTime"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

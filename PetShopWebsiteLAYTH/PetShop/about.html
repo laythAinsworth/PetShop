@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Paws &amp; Whiskers Pet Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Paws <span>&amp;</span> Whiskers</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Pets &amp; Products</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="order.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-banner">
+    <h1>About Us</h1>
+    <button class="btn" id="themeBtn">Dark Mode</button>
+  </div>
+
+  <main>
+    <!-- Our story -->
+    <section class="two-columns">
+      <div>
+        <h2 style="text-align:left;">Our Story</h2>
+        <p>
+          Paws &amp; Whiskers started in 2020 as a small family shop in Riyadh.
+          Our goal is simple: help every pet find a <strong>loving home</strong>
+          and give owners everything they need to take care of them.
+        </p>
+        <p>
+          Today we care for dozens of dogs and cats, and we work with
+          local vets to make sure every animal is <em>healthy and happy</em>.
+        </p>
+      </div>
+      <div>
+        <img src="images/pug.jpg" alt="A pug in our shop" class="rounded-img">
+      </div>
+    </section>
+
+    <!-- How to adopt (ordered list) -->
+    <section class="info-box">
+      <h2>How to Get Your New Pet</h2>
+      <ol>
+        <li>Browse our pets on the <a href="products.html">Pets &amp; Products</a> page.</li>
+        <li>Fill in the <a href="order.html">order form</a>.</li>
+        <li>We call you to confirm your order.</li>
+        <li>Visit the shop and take your new friend home!</li>
+      </ol>
+    </section>
+
+    <!-- Opening hours (table) -->
+    <section>
+      <h2>Opening Hours</h2>
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>Open</th>
+          <th>Close</th>
+        </tr>
+        <tr>
+          <td>Sunday - Thursday</td>
+          <td>9:00 AM</td>
+          <td>10:00 PM</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>4:00 PM</td>
+          <td>11:00 PM</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>10:00 AM</td>
+          <td>11:00 PM</td>
+        </tr>
+      </table>
+      <p style="text-align:center;" id="openStatus"></p>
+    </section>
+
+    <!-- Contact info (unordered list) -->
+    <section class="info-box">
+      <h2>Contact Us</h2>
+      <ul>
+        <li>Address: King Fahd Road, Riyadh</li>
+        <li>Phone: 011 000 0000</li>
+        <li>Email: <a href="mailto:info@pawswhiskers.sa">info@pawswhiskers.sa</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Paws &amp; Whiskers Pet Shop - Riyadh, Saudi Arabia</p>
+    <p id="dateTime"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

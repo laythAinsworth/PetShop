@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order | Paws &amp; Whiskers Pet Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Paws <span>&amp;</span> Whiskers</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Pets &amp; Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="order.html" class="active">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-banner">
+    <h1>Order Form</h1>
+    <button class="btn" id="themeBtn">Dark Mode</button>
+  </div>
+
+  <main>
+    <section>
+      <h2>Order Your New Pet</h2>
+
+      <form id="orderForm">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" placeholder="e.g. Ahmed Ali">
+        <span class="error" id="nameError"></span>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="example@email.com">
+        <span class="error" id="emailError"></span>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="05XXXXXXXX">
+        <span class="error" id="phoneError"></span>
+
+        <label for="pet">Choose a Pet:</label>
+        <select id="pet">
+          <option value="">-- Select a pet --</option>
+          <option value="1500">Max - Beagle (1,500 SAR)</option>
+          <option value="2500">Luna - Corgi (2,500 SAR)</option>
+          <option value="2200">Snow - Husky (2,200 SAR)</option>
+          <option value="2000">Sunny - Golden Retriever (2,000 SAR)</option>
+          <option value="600">Shadow - Black Cat (600 SAR)</option>
+          <option value="700">Tiger - Tabby Cat (700 SAR)</option>
+          <option value="800">Misty - Grey Cat (800 SAR)</option>
+        </select>
+        <span class="error" id="petError"></span>
+
+        <label>Extra Products:</label>
+        <input type="checkbox" class="extra" id="food" value="120">
+        <label for="food" class="checkbox-label">Pet Food (120 SAR)</label>
+        <input type="checkbox" class="extra" id="bed" value="150">
+        <label for="bed" class="checkbox-label">Pet Bed (150 SAR)</label>
+        <input type="checkbox" class="extra" id="toys" value="50">
+        <label for="toys" class="checkbox-label">Toy Pack (50 SAR)</label>
+
+        <label for="pickupDate">Pickup Date:</label>
+        <input type="date" id="pickupDate">
+        <span class="error" id="dateError"></span>
+
+        <label for="notes">Notes (optional):</label>
+        <textarea id="notes" rows="3" placeholder="Anything we should know?"></textarea>
+
+        <div class="total-box">
+          Total Price: <strong id="totalPrice">0</strong> SAR
+        </div>
+
+        <p style="text-align:center;">
+          <button type="submit" class="btn">Submit Order</button>
+          <button type="reset" class="btn btn-outline" id="resetBtn">Clear</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Paws &amp; Whiskers Pet Shop - Riyadh, Saudi Arabia</p>
+    <p id="dateTime"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

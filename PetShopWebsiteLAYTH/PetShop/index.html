@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Paws &amp; Whiskers Pet Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and navigation menu (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Paws <span>&amp;</span> Whiskers</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Pets &amp; Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="order.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero section -->
+  <div class="hero">
+    <h1>Welcome to Paws &amp; Whiskers</h1>
+    <p>Your friendly pet shop in Riyadh for happy pets and happy owners.</p>
+    <a href="products.html" class="btn">Meet Our Pets</a>
+    <button class="btn btn-outline" id="themeBtn">Dark Mode</button>
+  </div>
+
+  <main>
+    <!-- Welcome message -->
+    <section>
+      <h2 id="greeting">Hello!</h2>
+      <p style="text-align:center;">
+        We sell healthy dogs and cats, plus food, toys and accessories.
+        Every pet in our shop is vaccinated and checked by a vet before going home.
+      </p>
+    </section>
+
+    <!-- Pet of the day (image changes with a button) -->
+    <section class="two-columns">
+      <div>
+        <img src="images/beagle.jpg" alt="Pet of the day" id="petImage" class="rounded-img">
+      </div>
+      <div>
+        <h2>Pet of the Day</h2>
+        <h3 id="petName">Max the Beagle</h3>
+        <p id="petInfo">Friendly, playful and great with kids.</p>
+        <button class="btn" id="nextPetBtn">Show Next Pet</button>
+      </div>
+    </section>
+
+    <!-- Why choose us (unordered list) -->
+    <section class="info-box">
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>All pets are vaccinated and vet-checked</li>
+        <li>Premium food and accessories at fair prices</li>
+        <li>Free first grooming session with every pet</li>
+        <li>Friendly staff ready to answer your questions</li>
+      </ul>
+    </section>
+
+    <!-- Pet care tips (show / hide) -->
+    <section style="text-align:center;">
+      <button class="btn" id="tipsBtn">Show Pet Care Tips</button>
+      <div class="info-box" id="tips" style="text-align:left;">
+        <h3>Quick Pet Care Tips</h3>
+        <ol>
+          <li>Give your pet fresh water every day.</li>
+          <li>Feed them at the same times each day.</li>
+          <li>Visit the vet at least once a year.</li>
+          <li>Play with your pet daily to keep them active.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer>
+    <p>&copy; 2026 Paws &amp; Whiskers Pet Shop - Riyadh, Saudi Arabia</p>
+    <p id="dateTime"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
